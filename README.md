@@ -158,7 +158,7 @@ authentication, cart management and order processing.
 
 <!-- [](https://github-profile-trophy.vercel.app/?username=AdityaBhushan1&theme=darkhub&no-frame=true&no-bg=true&margin-w=4) -->
 
------------------------------------------------------------------------- -->
+<!-- ------------------------------------------------------------------------ --> -->
 
 *"Building, breaking, learning, and building again."*
 
