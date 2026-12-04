@@ -160,12 +160,7 @@ authentication, cart management and order processing.
 
 ------------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
-`<i>`{=html}"Building, breaking, learning, and building
-again."`</i>`{=html} `<br>`{=html}`<br>`{=html}
-`<img src="https://komarev.com/ghpvc/?username=AdityaBhushan1&style=flat-square&color=brightgreen" alt="Profile Views"/>`{=html}
-```{=html}
-</p>
-```
+*"Building, breaking, learning, and building again."*
+
+![Profile
+Views](https://komarev.com/ghpvc/?username=AdityaBhushan1&style=flat-square&color=brightgreen)
