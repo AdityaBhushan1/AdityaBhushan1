@@ -112,7 +112,7 @@ Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-ba
 
 ------------------------------------------------------------------------
 
-## 🚀 Featured Projects
+<!-- ## 🚀 Featured Projects
 
 ### ☕ Burans Café --- AI-Assisted Website
 
@@ -132,7 +132,7 @@ Cloud.
 A backend project built around Django REST Framework, PostgreSQL,
 authentication, cart management and order processing.
 
-------------------------------------------------------------------------
+------------------------------------------------------------------------ -->
 
 ## 🌱 Currently Exploring
 
